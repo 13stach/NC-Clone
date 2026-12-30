@@ -26,7 +26,7 @@ pip install -r requirements.txt
 python main.py
 ```
 lub wypakuj w Windows np. na dysk E:/nc_clone.
-W systemie Windows można też uruchomić `nc_clone.bat`. W Linuksie i macOS zwykle używa się polecenia `python3 main.py`.
+W systemie Windows można też uruchomić z `nc_clone.bat`. W Linuksie i macOS zwykle używa się polecenia `python3 main.py`.
 
 ### Instalacja Thonny (Windows)
 1. Pobierz i zainstaluj [Thonny](https://thonny.org/).
