@@ -1,6 +1,7 @@
 # NC Clone
 
-Dwupanelowy menedżer plików w terminalu, wzorowany na programie Norton Commander i napisany w Pythonie.
+Dwupanelowy menedżer plików w terminalu, wzorowany na programie Norton Commander, napisany w Pythonie.
+Czynnie wspomagała ten proces AI;)
 Projekt ma charakter **edukacyjny**: pokazuje możliwości języka Python. Kod zawiera komentarze po polsku.
 
 ![NC Clone - widok programu z oknem pomocy](docs/images/nc_clone.png)
@@ -14,34 +15,35 @@ Projekt ma charakter **edukacyjny**: pokazuje możliwości języka Python. Kod z
 - pobieranie plików z adresu URL z pauzą, wznawianiem i kolejką.
 
 ## Wymagania
-- Python 3.8 lub nowszy
+- Python 3.3 lub nowszy
 - Windows: pakiet `windows-curses`
 
 ## Instalacja i uruchomienie
-Pobierz projekt (**Code → Download ZIP**), rozpakuj go i w jego folderze wpisz:
+Pobierz projekt (**Code → Download ZIP**), rozpakuj go, w folderze wpisz:
 
 ```bash
 pip install -r requirements.txt
 python main.py
 ```
-lub wypakuj w Windows np. na dysk E:/nc_clone
+lub wypakuj w Windows np. na dysk E:/nc_clone.
 W systemie Windows można też uruchomić `nc_clone.bat`. W Linuksie i macOS zwykle używa się polecenia `python3 main.py`.
 
-### Instalacja w Thonny (Windows)
+### Instalacja Thonny (Windows)
 1. Pobierz i zainstaluj [Thonny](https://thonny.org/).
 2. Otwórz **Narzędzia → Zarządzaj pakietami…** (*Tools → Manage packages…*).
 3. Wyszukaj `windows-curses` i kliknij **Zainstaluj**.
-4. Uruchom `nc_clone.bat`.
+4. Uruchom `nc_clone.bat` i możesz podziwiać co potrafi Python.
 
 ## Budowanie pliku EXE (opcjonalnie)
-Zainstaluj `pyinstaller` (tak jak `windows-curses` lub poleceniem `pip install pyinstaller`), a następnie w oknie powłoki systemowej przejdź do folderu projektu i uruchom:
+Zainstaluj `pyinstaller` (tak jak `windows-curses` lub poleceniem `pip install pyinstaller`), a następnie w oknie powłoki systemowej przejdź do folderu projektu:
 
-```
 cd /d "E:\nc_clone"  
+
+i uruchom:
+
 "%LOCALAPPDATA%\Programs\Thonny\python.exe" -m PyInstaller --onefile --console --name nc_clone --hidden-import _curses --hidden-import _curses_panel main.py
 ```
-
-`E:\nc_clone` zastąp swoją ścieżką. Gotowy plik znajdziesz w `dist\nc_clone.exe`.
+Gotowy plik znajdziesz w `dist\nc_clone.exe`, będzie się uruchamiał w Terminalu.
 
 ## Najważniejsze klawisze
 | Klawisz | Działanie |
@@ -65,7 +67,7 @@ cd /d "E:\nc_clone"
 | `downloader.py` | pobieranie w osobnym wątku |
 
 ## Uwagi
-To program do nauki, więc testuj go na kopiach plików.
+To program do nauki, więc testuj go na kopiach plików, dokłądaj własne polecenia, baw się do znudzenia;)
 - Przed nadpisaniem istniejących plików program prosi o potwierdzenie.
 - Ustawienia i kolejka są zapisywane w katalogu domowym (`.nc_clone_config.json`, `.nc_clone_queue.json`).
 
